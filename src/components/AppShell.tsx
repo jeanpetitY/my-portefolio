@@ -6,8 +6,9 @@ type AppShellProps = { children: ReactNode; className?: string };
 
 const AppShell = ({ children, className = '' }: AppShellProps) => (
   <div className={'portfolio-shell ' + className}>
+    <a className="skip-link" href="#main-content">Skip to content</a>
     <SiteNav />
-    <div className="page-transition">{children}</div>
+    <main className="page-transition" id="main-content" tabIndex={-1}>{children}</main>
     <SiteFooter />
   </div>
 );

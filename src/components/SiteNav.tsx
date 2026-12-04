@@ -1,5 +1,6 @@
 import { Link } from 'rasengan';
 import ThemeToggle from '@/components/ThemeToggle';
+import ResumeDownload from '@/components/ResumeDownload';
 
 const SiteNav = () => (
   <header className="site-header">
@@ -16,6 +17,7 @@ const SiteNav = () => (
 
       <div className="nav-actions">
         <ThemeToggle />
+        <ResumeDownload className="nav-resume" label="CV" />
         <a className="nav-contact" href="mailto:jean.petit@tib.eu">Contact</a>
       </div>
     </nav>

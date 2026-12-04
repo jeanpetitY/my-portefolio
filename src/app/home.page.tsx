@@ -1,20 +1,21 @@
 import { type PageComponent, Link } from 'rasengan';
 import Image from '@rasenganjs/image';
 import AppShell from '@/components/AppShell';
+import ResumeDownload from '@/components/ResumeDownload';
 
 const experiences = [
   {
-    period: 'Current',
+    period: '2026 — Present',
     organization: 'TIB · Leibniz University Hannover',
     role: 'PhD Researcher',
-    text: 'Researching the Neuro-Symbolic Organization of Scientific Knowledge while contributing to AI-supported tools for scholarly work, including TIB AIssistant and TIB MCP.',
+    text: 'Investigating the neuro-symbolic organization of scientific knowledge while engineering AI-supported scholarly infrastructure, including TIB AIssistant and TIB MCP.',
     tags: ['Neuro-symbolic AI', 'HCI', 'Knowledge graphs'],
   },
   {
     period: 'Since 2025',
     organization: 'TSOTSA · Food Information Engineering',
     role: 'Lead Developer',
-    text: 'Leading the development of the TSOTSA platform and its supporting food-data, annotation and knowledge-processing workflows.',
+    text: 'Leading the TSOTSA platform and its food-data, annotation and knowledge-processing workflows, including a provenance-aware graph with more than 994,000 RDF triples.',
     tags: ['Full-stack development', 'Food data', 'RAG'],
   },
   {
@@ -28,7 +29,7 @@ const experiences = [
     period: 'Jan 2024 — Dec 2025',
     organization: 'TIB · Software Engineering & HCI',
     role: 'Scholarship Research Student',
-    text: 'Worked on HCI for scholarly communication, multimodal food search and the augmentation of language models with food knowledge from the Open Research Knowledge Graph.',
+    text: 'Built and evaluated an ORKG-based RAG prototype covering more than 1,000 foods across approximately 50 African countries and contributed a PDF-annotation workflow to the ORKG frontend.',
     tags: ['Software engineering', 'Multimodal search', 'ORKG'],
   },
   {
@@ -44,19 +45,20 @@ const Home: PageComponent = () => (
   <AppShell className="home-page">
     <section className="home-hero">
       <div className="hero-copy">
-        <p className="eyebrow"><span className="live-dot" /> PhD student at TIB · Hannover</p>
+        <p className="eyebrow"><span className="live-dot" /> PhD researcher at TIB · Hannover</p>
         <h1 className="hero-title">
           <span>Hi, I&apos;m</span>
           <span className="generated-name-box"><span className="generated-name">Jean Petit BIKIM</span></span>
         </h1>
         <p className="hero-text">
-          I am a PhD student at TIB and Leibniz University Hannover. I investigate
-          how artificial intelligence, human-computer interaction and knowledge graphs
-          can make scientific knowledge easier to organize, access and reuse.
+          I build neuro-symbolic AI systems that connect language models, knowledge graphs
+          and human-centered interfaces. My work turns research questions into evaluated
+          pipelines, open datasets and tools that researchers can use.
         </p>
         <div className="hero-actions">
           <Link className="button button-primary" to="/projects">Explore my projects</Link>
           <Link className="button button-secondary" to="/publications">View publications</Link>
+          <ResumeDownload className="button button-secondary button-resume" />
         </div>
       </div>
 
@@ -72,9 +74,9 @@ const Home: PageComponent = () => (
 
     <section className="home-facts" aria-label="Profile highlights">
       <div><strong>PhD</strong><span>TIB · Leibniz University Hannover</span></div>
-      <div><strong>04</strong><span>Publicly indexed publications</span></div>
+      <div><strong>06</strong><span>Selected research outputs</span></div>
+      <div><strong>994K+</strong><span>RDF triples in TSOTSAGraph</span></div>
       <div><strong>02</strong><span>SemTab 2024 winning tracks</span></div>
-      <div><strong>2025</strong><span>SemTab co-chair</span></div>
     </section>
 
     <section className="practice-section section-shell">
@@ -102,14 +104,14 @@ const Home: PageComponent = () => (
           <h2>Research that ships.</h2>
         </div>
         <div className="work-list">
-          <a href="https://gitlab.com/TIBHannover/orkg/tib-aissistant" target="_blank" rel="noreferrer">
+          <a href="https://gitlab.com/TIBHannover/orkg/tib-aissistant" target="_blank" rel="noopener noreferrer">
             <span>TIB · AI-supported research</span><strong>TIB AIssistant</strong><p>AI assistants supporting researchers across the research life cycle.</p><small>LLMs · Agents · Research workflows</small>
           </a>
-          <a href="https://gitlab.com/TIBHannover/orkg/tib-aissistant/tib-mcp" target="_blank" rel="noreferrer">
+          <a href="https://gitlab.com/TIBHannover/orkg/tib-aissistant/tib-mcp" target="_blank" rel="noopener noreferrer">
             <span>TIB · Scholarly infrastructure</span><strong>TIB MCP</strong><p>MCP-compatible access to scholarly tools and research data services.</p><small>MCP · Tooling · Integrations</small>
           </a>
-          <a href="https://tsotsa.org" target="_blank" rel="noreferrer">
-            <span>Food information engineering</span><strong>TSOTSA</strong><p>Making food and nutrition information easier to search, understand and reuse.</p><small>Food data · RAG · Knowledge graphs</small>
+          <a href="https://doi.org/10.5281/zenodo.20400373" target="_blank" rel="noopener noreferrer">
+            <span>Open food knowledge · v2.1.0</span><strong>TSOTSAGraph</strong><p>A provenance-aware food knowledge graph containing 994,965 RDF triples and 1,834 food resources.</p><small>RDF · Provenance · Semantic alignment</small>
           </a>
         </div>
         <Link className="text-link" to="/projects">See all projects</Link>
@@ -124,7 +126,7 @@ const Home: PageComponent = () => (
       <div className="profile-grid">
         <article><span>Doctoral research</span><h3>Neuro-Symbolic Organization of Scientific Knowledge</h3><p>Research at TIB under the supervision of Prof. Dr. Sören Auer and Dr. Azanzi Jiomekong.</p></article>
         <article><span>Background</span><h3>Information Systems &amp; Software Engineering</h3><p>Master and Bachelor in Computer Science at the University of Yaoundé 1.</p></article>
-        <article><span>Technical practice</span><h3>AI, product and infrastructure</h3><p>Python, JavaScript, React, FastAPI, Django, LLMs, RAG, knowledge graphs, Docker, AWS and Kubernetes.</p></article>
+        <article><span>Technical practice</span><h3>AI, product and infrastructure</h3><p>Python, TypeScript, React, FastAPI, FastMCP, LLMs, RAG, knowledge graphs, Docker, AWS and Kubernetes.</p></article>
       </div>
     </section>
 
@@ -132,7 +134,7 @@ const Home: PageComponent = () => (
       <div className="experience-inner section-shell">
         <div className="section-heading experience-heading">
           <div><p className="eyebrow">Experience</p><h2>Research, engineering<br />and <span>delivery.</span></h2></div>
-          <p>My experience connects academic research, full-stack engineering and international benchmark organization.</p>
+          <p>My experience connects peer-reviewed research, full-stack engineering, open data and international benchmark organization.</p>
         </div>
         <div className="experience-list">
           {experiences.map((experience, index) => (
@@ -175,8 +177,8 @@ const Home: PageComponent = () => (
 
 Home.path = '/';
 Home.metadata = {
-  title: 'Jean Petit BIKIM — AI Researcher & Full-stack Developer',
-  description: 'Portfolio of Jean Petit BIKIM, PhD student at TIB working on AI, human-computer interaction and knowledge graphs.',
+  title: 'Jean Petit BIKIM — AI Research Engineer',
+  description: 'Portfolio of Jean Petit BIKIM, PhD researcher building neuro-symbolic AI, RAG systems, knowledge graphs and scholarly research tools.',
 };
 
 export default Home;

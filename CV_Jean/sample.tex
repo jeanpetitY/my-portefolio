@@ -1,0 +1,208 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,left=1.55cm,right=1.55cm,top=1.25cm,bottom=1.25cm]{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{tabularx}
+\usepackage{array}
+
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\definecolor{ink}{HTML}{172033}
+\definecolor{accent}{HTML}{176B87}
+\definecolor{muted}{HTML}{4B5563}
+
+\hypersetup{
+  colorlinks=true,
+  urlcolor=accent,
+  linkcolor=accent,
+  pdfauthor={Jean Petit Bikim},
+  pdftitle={Jean Petit Bikim - AI Research Engineer},
+  pdfsubject={Curriculum Vitae},
+  pdfkeywords={AI, neuro-symbolic AI, knowledge graphs, LLM, RAG, full-stack engineering}
+}
+\urlstyle{same}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}
+\renewcommand{\arraystretch}{1.0}
+
+\newcommand{\cvsection}[1]{%
+  \vspace{0.55em}%
+  {\large\bfseries\color{ink}\MakeUppercase{#1}}\par
+  \vspace{0.16em}\color{accent}\hrule height 1.1pt\color{black}\vspace{0.32em}
+}
+
+\newcommand{\entry}[4]{%
+  \begin{tabularx}{\textwidth}{@{}X>{\raggedleft\arraybackslash}p{3.5cm}@{}}
+    {\bfseries\color{ink}#1} & {\bfseries\color{muted}#2} \\
+    {\itshape\color{accent}#3} & {\itshape\color{muted}#4}
+  \end{tabularx}\par
+}
+
+\newenvironment{cvitems}{%
+  \begin{itemize}
+  \setlength{\leftmargin}{1.25em}
+  \setlength{\itemindent}{0pt}
+  \setlength{\itemsep}{0.12em}
+  \setlength{\parsep}{0pt}
+  \setlength{\topsep}{0.18em}
+  \setlength{\partopsep}{0pt}
+}{\end{itemize}}
+
+\newcommand{\project}[3]{%
+  {\bfseries\color{ink}#1}\hfill{\bfseries\color{muted}#2}\par
+  {\small #3}\par
+}
+
+\newcommand{\publication}[3]{%
+  {\small\raggedright\textbf{#1}. #2\nobreakspace\href{#3}{\textcolor{accent}{[View]}}\par}\vspace{0.22em}
+}
+
+\begin{document}
+
+{\fontsize{24}{27}\selectfont\bfseries\color{ink}Jean Petit BIKIM}\par
+\vspace{0.12em}
+{\large\bfseries\color{accent}AI Research Engineer \textbar{} Neuro-Symbolic AI, Knowledge Graphs \& Full-Stack Systems}\par
+\vspace{0.38em}
+{\small
+\href{mailto:jeanpetityvelos@gmail.com}{jeanpetityvelos@gmail.com}
+\enspace\textbar\enspace
+\href{tel:+237697083143}{+237 697 08 31 43}
+\enspace\textbar\enspace
+Hannover, Germany
+\par
+\vspace{0.14em}
+\href{https://www.linkedin.com/in/jeanpetit/}{linkedin.com/in/jeanpetit}
+\enspace\textbar\enspace
+\href{https://github.com/jeanpetitY}{github.com/jeanpetitY}
+\enspace\textbar\enspace
+\href{https://orcid.org/0009-0006-0458-7090}{ORCID 0009-0006-0458-7090}
+\enspace\textbar\enspace
+\href{https://dblp.org/pid/395/0332}{DBLP}
+}
+
+\cvsection{Summary}
+AI research engineer and PhD researcher specializing in neuro-symbolic AI, LLM/RAG systems,
+knowledge graphs and human-computer interaction. First author of an ACM SIGIR 2025 paper,
+co-chair of SemTab 2025 and co-creator of a 994,965-triple provenance-aware food knowledge graph. Proven
+record of turning research questions into reproducible datasets, evaluated AI pipelines and
+open-source systems.
+
+\cvsection{Core Skills}
+\textbf{Programming:} Python, TypeScript, JavaScript, HTML, CSS/SCSS\par
+\textbf{AI \& ML:} LLMs, RAG, prompt engineering, Transformers, PEFT/SFT, scikit-learn, LangChain\par
+\textbf{Knowledge \& Data:} Knowledge graphs, RDF, JSON-LD, ORKG, semantic retrieval, vector databases, PostgreSQL, MySQL\par
+\textbf{Frameworks:} FastAPI, FastMCP, Django, Flask, React, React Native\par
+\textbf{Infrastructure:} Docker, Kubernetes, AWS, Google Cloud, Git, GitHub/GitLab CI/CD, Linux, testing\par
+
+\cvsection{Experience}
+
+\entry{PhD Researcher}{2026-Present}{TIB: Leibniz Information Centre for Science and Technology / Leibniz University Hannover}{Hannover, Germany}
+\begin{cvitems}
+  \item Investigate the \textbf{neuro-symbolic organization of scientific knowledge}, combining LLMs,
+  knowledge graphs and interactive systems to improve scientific knowledge discovery and reuse.
+  \item Engineer AI-supported scholarly infrastructure, including \textbf{TIB AIssistant} and
+  \textbf{TIB MCP}, connecting research tools and data services to MCP-compatible assistants.
+  \item Developed an end-to-end semantic food-image pipeline linking image classifiers to ORKG and
+  USDA knowledge, with RAG/no-RAG nutrient inference, ablation studies and reproducible evaluation.
+\end{cvitems}
+
+\vspace{0.28em}
+\entry{Scholarship Research Student - Software Engineering \& HCI}{Jan 2024-Dec 2025}{TIB: Data Science \& Digital Libraries}{Hannover, Germany}
+\begin{cvitems}
+  \item Built and evaluated a multi-embedding RAG prototype over ORKG data covering \textbf{1,000+ foods
+  across approximately 50 African countries}, using Pinecone, Falcon 3 and LangChain.
+  \item Engineered an ORKG PDF-annotation workflow in \textbf{React/TypeScript}: integrated survey-table
+  extraction, unified PDF handling and shared CSV import; the contribution was merged into the ORKG frontend.
+  \item Published and presented the RAG work as first author at \textbf{ACM SIGIR 2025}, translating
+  the research prototype into a peer-reviewed contribution.
+\end{cvitems}
+
+\vspace{0.28em}
+\entry{Co-chair}{Jan-Nov 2025}{SemTab Challenge @ ISWC 2025}{International}
+\begin{cvitems}
+  \item Co-organized an international benchmark for semantic table interpretation and co-authored the
+  challenge report, covering the MammoTab and Secu-Table tracks.
+  \item Designed evaluation tasks and metrics, helped curate Secu-Table and coordinated evaluation;
+  the released dataset contains \textbf{1,500+ tables and 15,000+ annotated entities}.
+\end{cvitems}
+
+\cvsection{Awards \& Leadership}
+
+{\bfseries\color{ink}SemTab @ ISWC 2024: Winner, Accuracy and STI vs LLMs tracks}\hfill{\bfseries\color{muted}2024}\par
+{\small Member of the TSOTSA Team recognized for the top-performing systems in both entered tracks;
+the solution combined zero-shot and few-shot prompting, GPT-3 fine-tuning and rule-based annotation.}\par
+
+\vspace{0.32em}
+{\bfseries\color{ink}SemTab @ ISWC: Co-chair}\hfill{\bfseries\color{muted}2025}\par
+{\small Benchmark design, dataset curation, evaluation coordination and challenge-report authorship.}\par
+
+\newpage
+
+\cvsection{Selected Engineering \& Research Projects}
+
+\project{\href{https://doi.org/10.5281/zenodo.20400373}{TSOTSAGraph: Provenance-Aware Linked Open Food Knowledge Graph}}{2026}{%
+Co-created an ORKG-compatible food knowledge graph with \textbf{994,965 RDF triples},
+\textbf{59,834 named individuals} and \textbf{1,834 food resources}; released as a citable open dataset.}
+
+\vspace{0.33em}
+\project{\href{https://github.com/jeanpetitY/semantic-image-annotation}{Semantic Food Image Annotation \& Nutrient Inference}}{2026}{%
+Built a modular Python pipeline for dataset preparation, USDA/ORKG enrichment, JSON-LD linkage,
+CLIP/BEiT/DINOv3 fine-tuning, semantic retrieval, nutrient inference and ablation-based evaluation.}
+
+\vspace{0.33em}
+\project{\href{https://gitlab.com/TIBHannover/orkg/tib-aissistant/tib-mcp}{TIB MCP: Scholarly Tool Server}}{2026}{%
+Built a FastMCP architecture for scholarly tools with stdio and streamable-HTTP transports,
+environment-based configuration, Docker packaging and unit, contract and integration tests.}
+
+\cvsection{Education}
+
+\entry{Doctoral Research in Computer Science}{2026-Present}{Leibniz University Hannover / TIB}{Hannover, Germany}
+\begin{cvitems}
+  \item Topic: \textit{Neuro-Symbolic Organization of Scientific Knowledge}; supervised by
+  Prof. Dr. S\"oren Auer and Dr. Azanzi Jiomekong.
+\end{cvitems}
+
+\vspace{0.24em}
+\entry{MSc in Computer Science}{2023-2025}{University of Yaounde I}{Yaounde, Cameroon}
+\begin{cvitems}
+  \item Information Systems and Software Engineering; thesis on user interfaces for scholarly
+  knowledge graphs using a neuro-symbolic AI approach.
+\end{cvitems}
+
+\vspace{0.24em}
+\entry{BSc in Computer Science}{2019-2022}{University of Yaounde I}{Yaounde, Cameroon}
+\begin{cvitems}
+  \item Information Systems and Software Engineering.
+\end{cvitems}
+
+\cvsection{Selected Publications \& Research Outputs}
+
+\publication{Acquisition and Organization of Food Composition Data Using a Neuro-Symbolic Approach}{Co-author and presenter, 10th International Conference on Agricultural Statistics (ICAS X), 2026}{https://www.isi-next.org/abstracts/submissions/53/}
+
+\publication{TSOTSAGraph: A Provenance-Aware Linked Open Food Knowledge Graph}{Dataset co-creator, Zenodo, 2026. DOI: \mbox{10.5281/zenodo.20400373}}{https://doi.org/10.5281/zenodo.20400373}
+
+\publication{Fair Access to Food Data in Africa: An Approach Based on Retrieval-Augmented Generation}{First author and presenter, ACM SIGIR, 2025. DOI: 10.1145/3726302.3730266}{https://doi.org/10.1145/3726302.3730266}
+
+\publication{Results of SemTab 2025}{Co-author, Ontology Matching Workshop @ ISWC, 2025}{https://dblp.org/rec/conf/om2/HassanzadehCDAB25}
+
+\publication{Secu-Table: A Comprehensive Security Table Dataset for Evaluating Semantic Table Interpretation Systems}{Co-author, CoRR, 2025}{https://dblp.org/rec/journals/corr/abs-2511-06301}
+
+\publication{Leveraging GPT Models for Semantic Table Annotation}{First and corresponding author, SemTab 2024 Proceedings, CEUR-WS, 2025}{https://ceur-ws.org/Vol-3889/paper3.pdf}
+
+\cvsection{Certification \& Languages}
+
+\begin{tabularx}{\textwidth}{@{}X>{\raggedleft\arraybackslash}p{3.5cm}@{}}
+\textbf{Full-Stack Developer Nanodegree}, Udacity & 2022-2023 \\
+\textbf{French}: Native \quad \textbf{English}: Fluent & \\
+\end{tabularx}
+
+\end{document}

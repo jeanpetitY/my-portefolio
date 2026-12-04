@@ -30,9 +30,9 @@ const projects = [
     number: '04',
     type: 'Open research dataset',
     title: 'TSOTSAGraph',
-    text: 'An open and citable graph dataset supporting research and experimentation in food information engineering.',
-    tags: ['Food data', 'Graph dataset', 'Open research'],
-    href: 'https://zenodo.org/records/20574941',
+    text: 'A provenance-aware open food knowledge graph containing 994,965 RDF triples, 59,834 named individuals and 1,834 food resources in version 2.1.0.',
+    tags: ['RDF', 'Provenance', 'Semantic alignment'],
+    href: 'https://doi.org/10.5281/zenodo.20400373',
   },
 ];
 
@@ -49,15 +49,15 @@ const Projects: PageComponent = () => (
       </div>
     </header>
 
-    <main className="project-grid section-shell" aria-label="Selected projects">
+    <section className="project-grid section-shell" aria-label="Selected projects">
       {projects.map((project) => (
-        <a className="project-card" href={project.href} target="_blank" rel="noreferrer" key={project.title}>
+        <a className="project-card" href={project.href} target="_blank" rel="noopener noreferrer" key={project.title}>
           <div className="project-card-top"><span>{project.number}</span><small>{project.type}</small></div>
           <div className="project-card-body"><h2>{project.title}</h2><p>{project.text}</p></div>
           <div className="project-card-footer"><div>{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div><strong>View project</strong></div>
         </a>
       ))}
-    </main>
+    </section>
   </AppShell>
 );
 

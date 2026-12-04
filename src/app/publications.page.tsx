@@ -4,6 +4,14 @@ import AppShell from '@/components/AppShell';
 const publications = [
   {
     year: '2026',
+    venue: 'Zenodo · Open dataset',
+    title: 'TSOTSAGraph: A Provenance-Aware Linked Open Food Knowledge Graph',
+    authors: 'Jean Petit Bikim · Azanzi Jiomekong · Charles Loic Njiosseu · Gollam Rabby · Sören Auer',
+    text: 'Version 2.1.0 provides 994,965 RDF triples, explicit provenance and reviewed semantic alignments across 1,834 food resources.',
+    href: 'https://doi.org/10.5281/zenodo.20400373',
+  },
+  {
+    year: '2026',
     venue: 'ICAS X 2026 · Conference paper',
     title: 'Acquisition and Organization of Food Composition Data using a Neuro-Symbolic Approach',
     authors: 'Azanzi Jiomekong · Germain Kansci · Sören Auer · Jouonzo Josiane · Jean Petit BIKIM · Félicitée Nguefack · Isabelle Mekone Nkwele · Hélène Kamo Selangai',
@@ -48,24 +56,24 @@ const Publications: PageComponent = () => (
   <AppShell className="inner-page publications-page">
     <header className="inner-hero section-shell">
       <div>
-        <p className="eyebrow">Publications · 05</p>
+        <p className="eyebrow">Research outputs · 06</p>
         <h1>Research<br /><span>made public.</span></h1>
       </div>
       <div className="inner-hero-copy">
         <p>Published and co-authored work across AI, semantic table interpretation, food data and scholarly knowledge.</p>
-        <span>05 publications · 01 conference presentation</span>
+        <span>05 publications · 01 open dataset</span>
       </div>
     </header>
 
-    <main className="publication-list section-shell" aria-label="Publications">
+    <section className="publication-list section-shell" aria-label="Publications">
       {publications.map((publication) => (
-        <a className="publication-row" href={publication.href} target="_blank" rel="noreferrer" key={publication.title}>
+        <a className="publication-row" href={publication.href} target="_blank" rel="noopener noreferrer" key={publication.title}>
           <div className="publication-meta"><strong>{publication.year}</strong><span>{publication.venue}</span></div>
           <div className="publication-copy"><h2>{publication.title}</h2><p className="publication-authors">{publication.authors}</p><p>{publication.text}</p></div>
-          <span className="publication-action">View paper</span>
+          <span className="publication-action">{publication.venue.includes('dataset') ? 'View dataset' : 'View paper'}</span>
         </a>
       ))}
-    </main>
+    </section>
 
     <section className="talk-section">
       <div className="section-shell talk-inner">
@@ -74,14 +82,14 @@ const Publications: PageComponent = () => (
           <span>Conference paper · ICAS X · 2026 · Kraków, Poland</span>
           <h3>Acquisition and Organization of Food Composition Data using a Neuro-Symbolic Approach</h3>
           <p>I presented this co-authored paper at ICAS X in Kraków. Its official conference PDF is available directly from the International Statistical Institute.</p>
-          <a href="https://www.isi-next.org/media/abstracts/icas-x-2026_361783655c1c367453539ed56661392d.pdf" target="_blank" rel="noreferrer">Read the conference paper</a>
+          <a href="https://www.isi-next.org/media/abstracts/icas-x-2026_361783655c1c367453539ed56661392d.pdf" target="_blank" rel="noopener noreferrer">Read the conference paper</a>
         </article>
       </div>
     </section>
 
     <div className="research-profile section-shell">
       <span>For DBLP-indexed publications</span>
-      <a href="https://dblp.org/pid/395/0332" target="_blank" rel="noreferrer">View my DBLP profile</a>
+      <a href="https://dblp.org/pid/395/0332" target="_blank" rel="noopener noreferrer">View my DBLP profile</a>
     </div>
   </AppShell>
 );
@@ -89,7 +97,7 @@ const Publications: PageComponent = () => (
 Publications.path = '/publications';
 Publications.metadata = {
   title: 'Publications — Jean Petit BIKIM',
-  description: 'Publications and conference presentations by Jean Petit BIKIM.',
+  description: 'Publications, datasets and conference presentations by AI researcher Jean Petit BIKIM.',
 };
 
 export default Publications;
