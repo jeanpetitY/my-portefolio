@@ -56,8 +56,7 @@ const SiteNav = () => {
           aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
           onClick={() => setIsMenuOpen((isOpen) => !isOpen)}
         >
-          <span>{isMenuOpen ? 'Close' : 'Menu'}</span>
-          <span className="nav-menu-icon" aria-hidden="true"><span /><span /></span>
+          <span className="nav-menu-icon" aria-hidden="true"><span /><span /><span /></span>
         </button>
       </nav>
     </header>
