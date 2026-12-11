@@ -353,6 +353,29 @@ img { max-width: 100%; }
 .practice-grid h3 { margin: 44px 0 13px; font: 600 23px var(--font-display); letter-spacing: -.045em; }
 .practice-grid p { margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.72; }
 
+.skills-section { padding: 104px 0 108px; border-top: 1px solid var(--line); background: var(--surface); scroll-margin-top: 76px; }
+.skills-heading { align-items: end; }
+.skills-grid { margin-top: 58px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.skill-card {
+  min-height: 470px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--accent);
+  background: var(--bg);
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+.skill-card:nth-child(2) { border-top-color: var(--signal); }
+.skill-card:nth-child(3) { border-top-color: var(--ink); }
+.skill-card:hover { transform: translateY(-6px); border-color: var(--accent-strong); box-shadow: var(--shadow); }
+.skill-card-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; }
+.skill-card-heading > span { color: var(--signal); font: 500 .875rem/1.5 var(--font-mono); }
+.skill-card h3 { margin: 0; font: 600 clamp(2.4rem, 3.6vw, 3.7rem)/.95 var(--font-display); letter-spacing: -.075em; }
+.skill-card > p { margin: 34px 0 0; color: var(--muted); font-size: 1rem; line-height: 1.72; }
+.skill-list { margin: 28px 0 0; padding: 0; display: flex; flex-wrap: wrap; align-content: flex-start; gap: 8px; list-style: none; }
+.skill-list li { padding: 8px 10px; border: 1px solid var(--line); color: var(--ink); background: var(--surface); font: 500 .9375rem/1.35 var(--font-mono); }
+
 .current-work-section { border-block: 1px solid var(--line); background: var(--surface); }
 .current-work-inner { padding-top: 92px; padding-bottom: 88px; display: grid; grid-template-columns: .65fr 1.35fr; gap: 80px; }
 .compact-heading h2 { font-size: clamp(2.7rem, 4.1vw, 4.2rem); }
@@ -540,6 +563,7 @@ img { max-width: 100%; }
   .home-facts > div:nth-last-child(-n + 2) { border-bottom: 0; }
   .home-facts > div:first-child { padding-left: 20px; }
   .practice-section,
+  .skills-section,
   .profile-section,
   .recognition-section { padding-top: 72px; padding-bottom: 76px; }
   .section-heading,
@@ -552,6 +576,8 @@ img { max-width: 100%; }
   .section-heading > p { max-width: 620px; }
   .practice-grid { margin-top: 44px; grid-template-columns: 1fr; gap: 30px; }
   .practice-grid h3 { margin-top: 26px; }
+  .skills-grid { margin-top: 44px; grid-template-columns: 1fr; }
+  .skill-card { min-height: 0; }
   .current-work-inner { padding-top: 68px; padding-bottom: 68px; }
   .work-list a { grid-template-columns: 1fr; }
   .work-list strong,
@@ -585,13 +611,14 @@ img { max-width: 100%; }
     gap: 8px 16px;
   }
   .brand { grid-area: brand; }
-  .nav-links { grid-area: links; justify-content: space-between; gap: 16px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .nav-links { grid-area: links; justify-content: space-between; gap: 10px; padding-top: 8px; border-top: 1px solid var(--line); }
   .nav-links a:first-child { display: inline-flex; }
   .nav-links a { font-size: .875rem; }
   .nav-actions { grid-area: actions; gap: 6px; }
   .nav-resume { min-height: 40px; padding-inline: 11px; font-size: .875rem; }
   .theme-toggle { min-height: 40px; padding-inline: 9px; }
   .brand-mark { width: 34px; height: 34px; }
+  .skills-section { scroll-margin-top: 112px; }
   .hero-title { font-size: clamp(2.75rem, 10.5vw, 3.6rem); }
   .hero-text { font-size: 1.0625rem; }
   .hero-actions { display: grid; grid-template-columns: 1fr; }

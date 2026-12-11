@@ -6,7 +6,7 @@ const projects = [
     number: '01',
     type: 'AI-supported research',
     title: 'TIB AIssistant',
-    text: 'A platform of AI assistants supporting researchers from ideation and literature analysis to methodology, data analysis and scholarly writing.',
+    text: 'I contribute to a platform that supports researchers with literature work, methodology, data analysis and scientific writing.',
     tags: ['LLMs', 'Agents', 'Research workflows'],
     href: 'https://gitlab.com/TIBHannover/orkg/tib-aissistant',
   },
@@ -14,7 +14,7 @@ const projects = [
     number: '02',
     type: 'Scholarly infrastructure',
     title: 'TIB MCP',
-    text: 'A Model Context Protocol server that makes scholarly tools and research data services available to MCP-compatible AI assistants.',
+    text: 'I build tools for a Model Context Protocol server that connects scholarly services and research data to compatible assistants.',
     tags: ['MCP', 'FastMCP', 'Scholarly tools'],
     href: 'https://gitlab.com/TIBHannover/orkg/tib-aissistant/tib-mcp',
   },
@@ -22,7 +22,7 @@ const projects = [
     number: '03',
     type: 'Food information engineering',
     title: 'TSOTSA',
-    text: 'A food information platform connecting search, structured knowledge and intelligent assistance to improve access to nutrition information.',
+    text: 'I lead development of a food information platform that combines search, structured knowledge and intelligent assistance.',
     tags: ['Food data', 'RAG', 'Knowledge graphs'],
     href: 'https://tsotsa.org',
   },
@@ -30,9 +30,25 @@ const projects = [
     number: '04',
     type: 'Open research dataset',
     title: 'TSOTSAGraph',
-    text: 'A provenance-aware open food knowledge graph containing 994,965 RDF triples, 59,834 named individuals and 1,834 food resources in version 2.1.0.',
+    text: 'I co-created this provenance-aware open food knowledge graph with 994,965 RDF triples, 59,834 named individuals and 1,834 food resources.',
     tags: ['RDF', 'Provenance', 'Semantic alignment'],
     href: 'https://doi.org/10.5281/zenodo.20400373',
+  },
+  {
+    number: '05',
+    type: 'Computer vision & RAG',
+    title: 'Semantic Food AI',
+    text: 'I built this Python pipeline for food-image classification, USDA and ORKG enrichment, semantic retrieval and nutrient inference.',
+    tags: ['PyTorch', 'Transformers', 'Knowledge graphs'],
+    href: 'https://github.com/jeanpetitY/semantic-image-annotation',
+  },
+  {
+    number: '06',
+    type: 'Full-stack AI product',
+    title: 'OralEval',
+    text: 'I worked on an oral-exam simulator with a Next.js and TypeScript interface and a tested FastAPI and LangGraph backend.',
+    tags: ['Next.js', 'FastAPI', 'LangGraph'],
+    href: 'https://github.com/jeanpetitY/Backend-hackathon-l3s',
   },
 ];
 
@@ -40,12 +56,12 @@ const Projects: PageComponent = () => (
   <AppShell className="inner-page projects-page">
     <header className="inner-hero section-shell">
       <div>
-        <p className="eyebrow">Projects · 04</p>
+        <p className="eyebrow">Six selected projects</p>
         <h1>Research<br /><span>in practice.</span></h1>
       </div>
       <div className="inner-hero-copy">
-        <p>I build systems where research ideas become tools, infrastructure and reusable data.</p>
-        <span>AI assistants · Scholarly infrastructure · Food information</span>
+        <p>This selection shows the research software, data and AI systems I have built or helped develop.</p>
+        <span>Frontend, backend, AI and scholarly infrastructure</span>
       </div>
     </header>
 
@@ -63,7 +79,7 @@ const Projects: PageComponent = () => (
 
 Projects.path = '/projects';
 Projects.metadata = {
-  title: 'Projects — Jean Petit BIKIM',
+  title: 'Projects - Jean Petit BIKIM',
   description: 'AI, scholarly infrastructure and food information projects by Jean Petit BIKIM.',
 };
 

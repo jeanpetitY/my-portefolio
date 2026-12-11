@@ -31,13 +31,13 @@ const SiteFooter = () => (
         <div className="footer-actions">
           <a className="footer-contact-button" href="mailto:jean.petit@tib.eu">Contact me</a>
           <ResumeDownload className="footer-social footer-resume" />
-          <a className="footer-social" href="https://github.com/jeanpetitY" target="_blank" rel="noopener noreferrer" aria-label="GitHub — jeanpetitY">
+          <a className="footer-social" href="https://github.com/jeanpetitY" target="_blank" rel="noopener noreferrer" aria-label="GitHub, jeanpetitY">
             <GithubIcon /><span>GitHub</span>
           </a>
-          <a className="footer-social" href="https://gitlab.com/jean.bikim" target="_blank" rel="noopener noreferrer" aria-label="GitLab — Jean Petit BIKIM">
+          <a className="footer-social" href="https://gitlab.com/jean.bikim" target="_blank" rel="noopener noreferrer" aria-label="GitLab, Jean Petit BIKIM">
             <GitlabIcon /><span>GitLab</span>
           </a>
-          <a className="footer-social" href="https://www.linkedin.com/in/jeanpetit/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn — Jean Petit BIKIM">
+          <a className="footer-social" href="https://www.linkedin.com/in/jeanpetit/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn, Jean Petit BIKIM">
             <LinkedinIcon /><span>LinkedIn</span>
           </a>
         </div>

@@ -5,12 +5,13 @@ import ResumeDownload from '@/components/ResumeDownload';
 const SiteNav = () => (
   <header className="site-header">
     <nav className="site-nav" aria-label="Main navigation">
-      <Link className="brand" to="/" aria-label="Jean Petit BIKIM — Home">
+      <Link className="brand" to="/" aria-label="Jean Petit BIKIM, Home">
         <img className="brand-mark" src="/logo.svg" alt="" width="64" height="64" />
       </Link>
 
       <div className="nav-links">
         <Link to="/">Home</Link>
+        <a href="/#skills">Skills</a>
         <Link to="/projects">Projects</Link>
         <Link to="/publications">Publications</Link>
       </div>
