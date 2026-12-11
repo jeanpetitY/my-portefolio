@@ -46,7 +46,7 @@ const skillGroups = [
     number: '01',
     title: 'Frontend',
     summary: 'I build responsive web and mobile interfaces for research tools, data exploration and AI-assisted workflows.',
-    skills: ['React', 'Next.js', 'React Native', 'Expo', 'TypeScript', 'JavaScript', 'HTML5', 'CSS & SCSS', 'Tailwind CSS', 'Responsive UI'],
+    skills: ['React', 'Next.js', 'Rasengan.js', 'React Native', 'Expo', 'TypeScript', 'JavaScript', 'HTML5', 'CSS & SCSS', 'Tailwind CSS', 'Responsive UI'],
   },
   {
     number: '02',
