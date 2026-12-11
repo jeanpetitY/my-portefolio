@@ -555,7 +555,7 @@ img { max-width: 100%; }
   .theme-toggle { padding: 0 8px; }
   .home-hero { min-height: auto; padding: 58px 0 52px; grid-template-columns: 1fr; gap: 48px; }
   .hero-title { font-size: clamp(3.25rem, 11vw, 4.7rem); }
-  .hero-visual { justify-content: flex-start; }
+  .hero-visual { order: -1; justify-content: flex-start; }
   .portrait-frame { width: min(360px, 88%); }
   .home-facts { grid-template-columns: 1fr 1fr; }
   .home-facts > div { padding: 20px; border-bottom: 1px solid var(--line); }
