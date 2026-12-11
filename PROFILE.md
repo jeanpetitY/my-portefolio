@@ -1,4 +1,4 @@
-# Jean Petit BIKIM — dossier de contenu pour portfolio
+# Jean Petit BIKIM - dossier de contenu pour portfolio
 
 > Compilation de sources publiques effectuée le 20 juillet 2026, enrichie avec la mise à jour fournie par Jean Petit BIKIM. Les éléments non confirmés sont signalés.
 
