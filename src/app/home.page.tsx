@@ -8,36 +8,43 @@ const experiences = [
     period: '2026 - Present',
     organization: 'TIB and Leibniz University Hannover',
     role: 'PhD Researcher',
-    text: 'Investigating the neuro-symbolic organization of scientific knowledge while engineering AI-supported scholarly infrastructure, including TIB AIssistant and TIB MCP.',
-    tags: ['Neuro-symbolic AI', 'HCI', 'Knowledge graphs'],
+    text: 'Researching the neuro-symbolic organization of scientific knowledge through TSOTSA and TSOTSAGraph, while engineering TIB AIssistant, TIB MCP and other AI-supported scholarly infrastructure.',
+    tags: ['Neuro-symbolic AI', 'TSOTSA', 'Scholarly agents'],
   },
   {
     period: 'Since 2025',
     organization: 'TSOTSA, Food Information Engineering',
-    role: 'Lead Developer',
-    text: 'Leading the TSOTSA platform and its food-data, annotation and knowledge-processing workflows, including a provenance-aware graph with more than 994,000 RDF triples.',
-    tags: ['Full-stack development', 'Food data', 'RAG'],
+    role: 'Research Engineer',
+    text: 'Engineering a linked open food knowledge platform with semantic search, grounded assistance and multimodal data, and co-creating a provenance-aware graph with 994,965 RDF triples.',
+    tags: ['Knowledge graphs', 'Food data', 'RAG'],
   },
   {
     period: 'Jan - Nov 2025',
-    organization: 'SemTab @ ISWC',
-    role: 'Co-chair',
-    text: 'Co-organized SemTab 2025, designed evaluation tasks and performance metrics for SecuTable, contributed to system evaluation and helped prepare the challenge report.',
+    organization: 'SemTab at ISWC',
+    role: 'SemTab 2025 Co-chair',
+    text: 'Co-organized SemTab 2025, designed evaluation tasks and performance metrics for Secu-Table, contributed to system evaluation and co-authored the challenge report.',
     tags: ['Benchmark design', 'Evaluation', 'Community'],
   },
   {
     period: 'Jan 2024 - Dec 2025',
     organization: 'TIB, Software Engineering and HCI',
-    role: 'Scholarship Research Student',
+    role: 'Research Scholar',
     text: 'Built and evaluated an ORKG-based RAG prototype covering more than 1,000 foods across approximately 50 African countries and contributed a PDF-annotation workflow to the ORKG frontend.',
     tags: ['Software engineering', 'Multimodal search', 'ORKG'],
   },
   {
     period: '2024',
-    organization: 'SemTab @ ISWC, TSOTSA Team',
-    role: 'Challenge Participant',
-    text: 'Contributed to a GPT-based semantic table annotation system combining prompting, fine-tuning and rules, with top-performing results in the Accuracy and STI vs LLMs tracks.',
+    organization: 'TSOTSA Team, SemTab at ISWC',
+    role: 'AI Researcher - Challenge Winner',
+    text: 'Co-designed a hybrid semantic table annotation system combining prompting, GPT-3 fine-tuning and symbolic rules, winning the Accuracy and STI vs LLMs tracks.',
     tags: ['Semantic tables', 'GPT models', 'Team research'],
+  },
+  {
+    period: '2023',
+    organization: 'NeurIPS LLM Efficiency Challenge',
+    role: 'Challenge Participant',
+    text: 'Worked on efficient fine-tuning of an open-source LLM under the challenge constraint of one day and one GPU, with HELM-based benchmark evaluation.',
+    tags: ['Machine learning', 'LLM fine-tuning', 'HELM'],
   },
 ];
 
@@ -52,13 +59,13 @@ const skillGroups = [
     number: '02',
     title: 'Backend',
     summary: 'I develop APIs and MCP services that connect models, data sources and user-facing applications.',
-    skills: ['Python', 'FastAPI', 'Flask', 'Django', 'FastMCP & MCP', 'REST APIs', 'LangGraph', 'PostgreSQL', 'Docker', 'Kubernetes', 'AWS', 'pytest & CI/CD'],
+    skills: ['Python', 'FastAPI', 'Flask', 'Django', 'FastMCP & MCP', 'REST APIs', 'SQL', 'PostgreSQL', 'Docker', 'Kubernetes', 'AWS', 'Git', 'pytest & CI/CD'],
   },
   {
     number: '03',
     title: 'AI',
-    summary: 'My work combines language models, structured knowledge and computer vision in reproducible research pipelines.',
-    skills: ['LLMs', 'RAG', 'Agentic workflows', 'PyTorch', 'Transformers', 'Fine-tuning', 'LangChain', 'Knowledge graphs', 'RDF & SPARQL', 'Vector search', 'Computer vision'],
+    summary: 'My work combines machine learning, language models, AI agents, structured knowledge and computer vision.',
+    skills: ['Machine learning', 'Supervised learning', 'LLMs', 'RAG', 'AI agents', 'PyTorch', 'scikit-learn', 'Transformers', 'PEFT & SFT', 'LangChain', 'LangGraph', 'Knowledge graphs', 'RDF & SPARQL', 'Qdrant & Pinecone', 'Computer vision'],
   },
 ];
 
@@ -72,9 +79,9 @@ const Home: PageComponent = () => (
           <span className="generated-name-box"><span className="generated-name">Jean Petit BIKIM</span></span>
         </h1>
         <p className="hero-text">
-          I build neuro-symbolic AI systems that connect language models, knowledge graphs
-          and human-centered interfaces. My work turns research questions into evaluated
-          pipelines, open datasets and tools that researchers can use.
+          I research the neuro-symbolic organization of scientific knowledge through TSOTSA
+          and TSOTSAGraph, while engineering TIB AIssistant, TIB MCP and other AI-supported
+          scholarly tools.
         </p>
         <div className="hero-actions">
           <Link className="button button-primary" to="/projects">Explore my projects</Link>
@@ -112,9 +119,9 @@ const Home: PageComponent = () => (
         </p>
       </div>
       <div className="practice-grid">
-        <article><span>01</span><h3>Neuro-symbolic AI</h3><p>Combining language models with structured knowledge to organize and retrieve scientific information.</p></article>
-        <article><span>02</span><h3>Research interfaces</h3><p>Designing AI-supported interactions for scholarly communication, exploration and knowledge reuse.</p></article>
-        <article><span>03</span><h3>Knowledge systems</h3><p>Building full-stack assistants, MCP tools, RAG pipelines and knowledge-graph applications.</p></article>
+        <article><span>01</span><h3>Neuro-symbolic AI</h3><p>Using TSOTSA as a food-domain testbed for combining language models, knowledge graphs and multimodal data.</p></article>
+        <article><span>02</span><h3>Research interfaces</h3><p>Engineering TIB AIssistant and human-centered interactions for scholarly discovery, analysis and knowledge reuse.</p></article>
+        <article><span>03</span><h3>Knowledge systems</h3><p>Building TSOTSAGraph, TIB MCP, RAG pipelines and full-stack applications for research and open data.</p></article>
       </div>
     </section>
 
@@ -151,6 +158,9 @@ const Home: PageComponent = () => (
           <h2>What I am working on.</h2>
         </div>
         <div className="work-list">
+          <a href="https://tsotsa.org" target="_blank" rel="noopener noreferrer">
+            <span>TIB, doctoral research platform</span><strong>TSOTSA</strong><p>A linked open food knowledge platform for research, semantic discovery and culturally grounded nutrition information.</p><small>Knowledge graphs, semantic search and grounded assistance</small>
+          </a>
           <a href="https://gitlab.com/TIBHannover/orkg/tib-aissistant" target="_blank" rel="noopener noreferrer">
             <span>TIB, AI-supported research</span><strong>TIB AIssistant</strong><p>A platform of assistants for literature work, methodology, data analysis and scientific writing.</p><small>LLMs, agents and research workflows</small>
           </a>
@@ -171,7 +181,7 @@ const Home: PageComponent = () => (
         <h2>Research and<br /><span>engineering.</span></h2>
       </div>
       <div className="profile-grid">
-        <article><span>Doctoral research</span><h3>Neuro-Symbolic Organization of Scientific Knowledge</h3><p>Research at TIB under the supervision of Prof. Dr. Sören Auer and Dr. Azanzi Jiomekong.</p></article>
+        <article><span>Doctoral research</span><h3>Neuro-Symbolic Organization of Scientific Knowledge</h3><p>Research at TIB using TSOTSA and TSOTSAGraph as a food-domain testbed, under the supervision of Prof. Dr. Sören Auer and Dr. Azanzi Jiomekong.</p></article>
         <article><span>Background</span><h3>Information Systems &amp; Software Engineering</h3><p>Master and Bachelor in Computer Science at the University of Yaoundé 1.</p></article>
         <article><span>Technical practice</span><h3>Frontend, backend and AI</h3><p>I work across user interfaces, APIs, AI pipelines, knowledge systems and cloud infrastructure.</p></article>
       </div>
@@ -225,7 +235,7 @@ const Home: PageComponent = () => (
 Home.path = '/';
 Home.metadata = {
   title: 'Jean Petit BIKIM - AI Research Engineer',
-  description: 'Portfolio of Jean Petit BIKIM, PhD researcher building neuro-symbolic AI, RAG systems, knowledge graphs and scholarly research tools.',
+  description: 'Portfolio of Jean Petit BIKIM, PhD researcher building TSOTSA, TSOTSAGraph, TIB AIssistant, TIB MCP and neuro-symbolic AI systems.',
 };
 
 export default Home;

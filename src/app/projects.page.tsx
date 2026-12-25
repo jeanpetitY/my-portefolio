@@ -6,7 +6,7 @@ const projects = [
     number: '01',
     type: 'AI-supported research',
     title: 'TIB AIssistant',
-    text: 'I contribute to a platform that supports researchers with literature work, methodology, data analysis and scientific writing.',
+    text: 'I engineer a platform that supports researchers with literature work, methodology, data analysis and scientific writing.',
     tags: ['LLMs', 'Agents', 'Research workflows'],
     href: 'https://gitlab.com/TIBHannover/orkg/tib-aissistant',
   },
@@ -22,8 +22,8 @@ const projects = [
     number: '03',
     type: 'Food information engineering',
     title: 'TSOTSA',
-    text: 'I lead development of a food information platform that combines search, structured knowledge and intelligent assistance.',
-    tags: ['Food data', 'RAG', 'Knowledge graphs'],
+    text: 'I engineer a linked open food knowledge platform for research, semantic discovery and culturally grounded nutrition information.',
+    tags: ['Neuro-symbolic AI', 'Semantic search', 'Knowledge graphs'],
     href: 'https://tsotsa.org',
   },
   {
@@ -80,7 +80,7 @@ const Projects: PageComponent = () => (
 Projects.path = '/projects';
 Projects.metadata = {
   title: 'Projects - Jean Petit BIKIM',
-  description: 'AI, scholarly infrastructure and food information projects by Jean Petit BIKIM.',
+  description: 'TSOTSA, TSOTSAGraph, TIB AIssistant, TIB MCP and selected AI research projects by Jean Petit BIKIM.',
 };
 
 export default Projects;

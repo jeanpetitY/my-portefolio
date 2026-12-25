@@ -7,7 +7,7 @@ const publications = [
     venue: 'Zenodo, open dataset',
     title: 'TSOTSAGraph: A Provenance-Aware Linked Open Food Knowledge Graph',
     authors: 'Jean Petit Bikim, Azanzi Jiomekong, Charles Loic Njiosseu, Gollam Rabby, Sören Auer',
-    text: 'Version 2.1.0 provides 994,965 RDF triples, explicit provenance and reviewed semantic alignments across 1,834 food resources.',
+    text: 'Provides 994,965 RDF triples, explicit provenance and reviewed semantic alignments across 1,834 food resources.',
     href: 'https://doi.org/10.5281/zenodo.20400373',
   },
   {
@@ -28,7 +28,7 @@ const publications = [
   },
   {
     year: '2025',
-    venue: 'OM @ ISWC 2025',
+    venue: 'OM, co-located with ISWC 2025',
     title: 'Results of SemTab 2025',
     authors: 'Oktie Hassanzadeh, Marco Cremaschi, Fabio D’Adda, Fidèl Jiomekong Azanzi, Jean Petit Bikim, Ernesto Jiménez-Ruiz',
     text: 'The challenge report covering benchmark datasets, tracks and evaluation of semantic table interpretation systems.',
@@ -36,19 +36,19 @@ const publications = [
   },
   {
     year: '2025',
-    venue: 'CoRR',
+    venue: 'arXiv preprint and Zenodo dataset',
     title: 'Secu-Table: A Comprehensive Security Table Dataset for Evaluating Semantic Table Interpretation Systems',
     authors: 'Azanzi Jiomekong, Jean Petit Bikim, Patricia Negoue, Joyce Chin',
     text: 'A security-focused table dataset for evaluating semantic table interpretation systems.',
-    href: 'https://dblp.org/rec/journals/corr/abs-2511-06301',
+    href: 'https://arxiv.org/abs/2511.06301',
   },
   {
     year: '2024',
-    venue: 'SemTab @ ISWC 2024',
+    venue: 'SemTab at ISWC 2024',
     title: 'Leveraging GPT Models For Semantic Table Annotation',
     authors: 'Jean Petit Bikim, Carick Atezong, Azanzi Jiomekong, Allard Oelen, Gollam Rabby, Jennifer D’Souza, Sören Auer',
     text: 'An approach combining prompting, fine-tuning and rules to apply GPT models to semantic table annotation.',
-    href: 'https://sem-tab-challenge.github.io/2024/semtab2024-proceedings/paper3.pdf',
+    href: 'https://ceur-ws.org/Vol-3889/paper3.pdf',
   },
 ];
 
